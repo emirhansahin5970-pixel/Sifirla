@@ -282,7 +282,7 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
   gelmesi hiç doğrulanmadı (simülatörde mümkün değil). Uygulamada bunun için
   "Test bildirimi gönder" düğmesi var (2 dakika sonrasına kurar).
 - **Android gerçek cihazda/emulatörde çalıştırılmadı** — yalnızca APK derlendi.
-- **Mağaza linkleri boş:** `APP_STORE_LINKI` / `PLAY_STORE_LINKI`.
+- **Play Store yok:** Android uygulaması mağazada değil. App Store: https://apps.apple.com/app/id6839690795 (sitede bağlı).
 
 ---
 
@@ -293,7 +293,10 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
 2. **App Store ekran görüntüleri** (6.9" ve 6.5") + bunlardan 4 tanesi siteye.
    Örnek veri gerçekçi ama uydurma olduğu belli olmalı; gerçek banka adı
    kullanılmaz.
-3. **App Store 1.0 gönderimi** — ücretsiz, yapay zekasız.
+3. ~~App Store 1.0 gönderimi~~ — **ONAYLANDI 2 Aralık 2026** (Apple ID 6839690795). İlk gönderim
+   2.1 "bilgi gerekli" aldı: inceleme notlarına amaç/kullanım/dış servis yok/bölge/lisans yazıldı +
+   gerçek iPhone ekran kaydı (.mp4) eklendi. Yaş 13+ (Küçük Değişiklik'te "sigara" kalemi yüzünden).
+   AB (DSA tacir doğrulaması) incelemede; Çin listeden çıkarıldı.
 4. **1.1** — yapay zeka (hibrit), güvenlik katmanları, Pro abonelik + deneme.
 
 ---
