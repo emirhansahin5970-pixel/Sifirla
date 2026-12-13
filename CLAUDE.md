@@ -297,7 +297,27 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
    2.1 "bilgi gerekli" aldı: inceleme notlarına amaç/kullanım/dış servis yok/bölge/lisans yazıldı +
    gerçek iPhone ekran kaydı (.mp4) eklendi. Yaş 13+ (Küçük Değişiklik'te "sigara" kalemi yüzünden).
    AB (DSA tacir doğrulaması) incelemede; Çin listeden çıkarıldı.
-4. **1.1** — yapay zeka (hibrit), güvenlik katmanları, Pro abonelik + deneme.
+4. **1.1 — Taksit takibi + destek (bağış)** (plan, 13 Aralık 2026):
+   - **Taksitli alışveriş takibi:** kart harcamasına "taksitli" seçeneği (ne aldın, tutar, taksit
+     sayısı, hangi kart). Her ay kartın borcunda hangi taksitlerin olduğu ("Kıyafet 3/6, ₺500"),
+     biten taksit kendiliğinden düşer; taksit yükü grafiği, "bu ay biten taksitler" bildirimi.
+     Mevcut `b.harcamalar` üzerine kurulur.
+   - **Destek ol (bağış):** uygulama TAMAMEN ÜCRETSİZ kalır. iPhone'da Apple uygulama içi satın alma
+     (tüketilebilir), 3 seçenek: 29 / 79 / 199 TL; teşekkür hediyesi = mevcut temadan türetilmiş özel tema.
+     Yerler: Daha sekmesinde sade bölüm + borç bitince kutlama ekranında tek satır. ISRAR YOK (açılışta,
+     borç eklerken, gecikme uyarısında gösterilmez). Mevcut StoreKit köprüsü (`SifirlaAbonelik.swift`)
+     tüketilebilir ürüne uyarlanır. Apple Small Business Program'a başvurulmalı (%15).
+     **YASAK:** uygulama içinden siteye/dış ödemeye yönlendiren buton (Apple 3.1.1 "steering"; Google Play de aynı).
+     Site ve web sürümü (`/uygulama/`) Apple kapsamı dışında: orada Buy Me a Coffee/Ko-fi gibi düz bağlantı olabilir
+     (kod/izleyici yok, yalnız link; hesabı kullanıcı açar). Site/gizlilik metni "ücretsiz, isteğe bağlı destek" olur.
+     Play Store'a geçince Android'de Google Play Billing (aynı ekran, ödeme platforma göre).
+5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
+   cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
+   kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
+   Yapı Kredi, İş, Ziraat, QNB); karartılmış örnek SS'ler gerekli. Risk: native köprü (ZEKA köprüsündeki
+   `registerPlugin` sorunu) çözülmeli.
+6. **Sonra** — yapay zeka (hibrit): cihaz içi Apple modeli ücretsiz; bulut yolu açılırsa ücretli (Premium) ve
+   gizlilik politikası + mağaza etiketi güncellenir. Satış düşünülürse: önce 6–12 ay büyüt/gelir; depo private yapılır.
 
 ---
 
