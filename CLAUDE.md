@@ -321,6 +321,15 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      ödedim" düğmesi (önceden eklenmiş borçlar için). HATIRLATMA testlerine eklenir.
    - **"Kapattığım borçlar":** kurulumdan önce bitirilmiş borç isteğe bağlı eklenir; plana girmez,
      ilerlemeye ("şimdiye kadar ₺X kapattın") sayılır.
+   - **Faiz oranı doğruluğu** (25 Aralık 2026): `FAIZ_TABLOSU_VARSAYILAN` ESKİ (Ekim 2026: 3,25/3,75/4,25,
+     KMH 4,25). TCMB 1 Aralık 2026'dan itibaren referans oranı 3,11 → 2,94 indirdi: kart 3,08 / 3,58 / 4,08,
+     KMH-nakit 4,08 (gecikme 3,38 / 3,88 / 4,38). Dilim sınırları değişmiş olabilir (haberlerde hem 30k/180k
+     hem 40k/200k; 18 Aralık 2026 tebliği 2026/14) → güncellemeden önce TCMB sayfasından doğrula.
+     Asgari tutardan faiz BULUNAMAZ (asgari = dönem borcunun %20/%40'ı, faizden bağımsız). Yapılacak:
+     (1) tabloyu güncelle + uygulamada "TCMB oranı, <ay yıl>" kaynağı göster; (2) "Ekstreyle eşitle"de
+     beklenen ile gerçek bakiye farkından örtük oranı hesapla, "bankan %X uyguluyor gibi, güncelleyelim mi?"
+     (FAIZ'e saf fonksiyon + test); (3) 1.2'de ekstre SS'inden oranı oku; (4) HEDEF'te gereken aylık tutarı
+     yukarı yuvarla (ör. 50 TL) ki küçük oran farkı hedefi kaçırtmasın (HEDEF testleri güncellenir).
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
    kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
