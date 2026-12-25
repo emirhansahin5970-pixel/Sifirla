@@ -311,6 +311,16 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      Site ve web sürümü (`/uygulama/`) Apple kapsamı dışında: orada Buy Me a Coffee/Ko-fi gibi düz bağlantı olabilir
      (kod/izleyici yok, yalnız link; hesabı kullanıcı açar). Site/gizlilik metni "ücretsiz, isteğe bağlı destek" olur.
      Play Store'a geçince Android'de Google Play Billing (aynı ekran, ödeme platforma göre).
+   - **"Bu dönemi zaten ödedim"** (25 Aralık 2026 kullanıcı geri bildirimi): kullanıcı uygulamayı ay
+     ortasında kurup bu dönemin ödemesini ÖNCEDEN yapmışsa uygulama yine bu dönemi bekliyor (hatırlatma,
+     Bu Ay, plan bu aydan). Sebep: `donemDurumu` yalnız `payments` içindeki kayıtlara bakar; "Ödedim"
+     ise bakiyeden de düşer (girilen bakiye zaten ödeme sonrası → çift düşüş). Çözüm: sihirbazda, son
+     ödeme günü bu dönem içinde yaklaşan borçlarda tek soru — "15 Aralık ödemesini (₺X) zaten yaptın mı?"
+     Evet → `payments`'a bakiyeyi DÜŞÜRMEYEN işaretli kayıt (ör. `{tarih, tutar, onceden: true}`); dönem
+     "ödendi", hatırlatma iptal, plan sonraki dönemden. Aynı seçenek borç detayında "Bu dönemi zaten
+     ödedim" düğmesi (önceden eklenmiş borçlar için). HATIRLATMA testlerine eklenir.
+   - **"Kapattığım borçlar":** kurulumdan önce bitirilmiş borç isteğe bağlı eklenir; plana girmez,
+     ilerlemeye ("şimdiye kadar ₺X kapattın") sayılır.
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
    kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
