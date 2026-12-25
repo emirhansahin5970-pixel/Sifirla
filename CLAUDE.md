@@ -330,6 +330,13 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      beklenen ile gerçek bakiye farkından örtük oranı hesapla, "bankan %X uyguluyor gibi, güncelleyelim mi?"
      (FAIZ'e saf fonksiyon + test); (3) 1.2'de ekstre SS'inden oranı oku; (4) HEDEF'te gereken aylık tutarı
      yukarı yuvarla (ör. 50 TL) ki küçük oran farkı hedefi kaçırtmasın (HEDEF testleri güncellenir).
+   - **"Hızlı kapat" tasarruf hamlesi** (25 Aralık 2026): diğerlerine göre küçük kalan borçları (ör. ₺4.000 +
+     ₺3.000) toplayıp hedef ver: "Toplam ₺7.000. Günde ₺234 kenara ayırırsan 30 günde ikisini de kapatırsın;
+     sonra bu borçların asgarisi (₺X) büyük borçlarına gider ve ₺Y faizden kurtulursun." `hamleler()`'e yeni kart;
+     tutar/gün/faiz MOTORDAN hesaplanır (uydurma rakam yok). Kumbara hedefine bağlanabilir ("bu hedef için
+     biriktir" → biriken tutar o borçlara yatırılır). Küçük borç seçimi: bakiyesi en düşük 1–3 borç, toplamı
+     diğerlerinin belirgin altında; Tasarruf Modu'nda serbest para biliniyorsa gerçekçi değilse süre uzatılır
+     (30/60/90 gün). TR + EN metin.
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
    kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
