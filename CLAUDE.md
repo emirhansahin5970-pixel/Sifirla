@@ -342,6 +342,15 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      biriktir" → biriken tutar o borçlara yatırılır). Küçük borç seçimi: bakiyesi en düşük 1–3 borç, toplamı
      diğerlerinin belirgin altında; Tasarruf Modu'nda serbest para biliniyorsa gerçekçi değilse süre uzatılır
      (30/60/90 gün). TR + EN metin.
+   - **Günlük / haftalık kenara ayır** (25 Aralık 2026): bu ay ödenmesi gereken TOPLAMI (tüm borçların bu
+     dönemki asgari ya da plan tutarı, kendi planı açıksa `planOdeme`) son ödeme günlerine kalan güne böl:
+     "Bu ay ödemen gereken ₺12.400. İlk son ödeme gününe 18 gün var → günde ₺689 ya da haftada ₺4.822
+     kenara ayırırsan bu ayın bütün ödemelerini rahat yaparsın." Vadeler farklı günlerdeyse her vadeye kadar
+     birikmesi gereken tutar sırayla hesaplanır (en yakın vade önce); maaş günü biliniyorsa maaştan önceki
+     vadeler ayrıca uyarılır. Günlük/haftalık seçimi kullanıcıda. İki kullanım: (1) TÜM borçlar için bu ayın
+     toplamı (Bu Ay sekmesi), (2) "Hızlı kapat" için küçük borçların tamamı (yukarıdaki hamle). Kumbara
+     hedefi olarak bağlanır ("bugün ₺689 kenara koydum" → kumbaraya). Rakamlar motordan/`donemDurumu`'ndan,
+     ödenmiş dönemler (ve "zaten ödedim") düşülür; uydurma yok. TR + EN.
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
    kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
