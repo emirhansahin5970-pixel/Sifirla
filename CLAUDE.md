@@ -265,6 +265,11 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
   bir bulut proxy'sine düşülür. Hibrit tasarımın gizlilik sonuçları 1.1'de
   ayrıca ele alınacak — bulut yolu açılırsa gizlilik politikası ve mağaza
   gizlilik etiketi güncellenmek zorunda.
+- **REKLAM YOK, gelir yalnız bağış** (karar 25 Aralık 2026): uygulamaya ve siteye hiçbir zaman reklam
+  (AdMob vb.) konmaz — reklam SDK'sı veri toplar, "Veri Toplanmıyor" etiketi ve çevrimdışı mimari biter,
+  borç uygulamasında kredi reklamı çıkar. "Reklamsız yap" ücreti de yok. Gelir modeli: yalnız isteğe bağlı
+  **bağış** (1.1, "Destek ol"). Abonelik/Plus şimdilik YOK; ileride bulut yapay zeka gibi maliyetli bir
+  özellik gelirse ayrıca konuşulur.
 - **Jev kullanılmayacak.**
 
 ---
