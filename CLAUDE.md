@@ -351,6 +351,14 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      toplamı (Bu Ay sekmesi), (2) "Hızlı kapat" için küçük borçların tamamı (yukarıdaki hamle). Kumbara
      hedefi olarak bağlanır ("bugün ₺689 kenara koydum" → kumbaraya). Rakamlar motordan/`donemDurumu`'ndan,
      ödenmiş dönemler (ve "zaten ödedim") düşülür; uydurma yok. TR + EN.
+   - **Kişiselleştirilebilir panel / panel modları** (26 Aralık 2026, kullanıcı fikri): kullanıcı Genel
+     panelinin görünümünü kendisi seçsin; 3–4 seçenek (ör. yuvarlak yüzde halkası, ilerleme çubuğu, büyük
+     kalan borç rakamı, borçsuzluk gününe geri sayım). Fikir: bu, destek olanlara küçük bir hediye olsun
+     (yaklaşık 100 TL: hem destek hem kişiselleştirme). Temel görünüm ve tüm özellikler ücretsiz kalır.
+     Apple notu: ödemeyle kalıcı açılan şey **tüketilebilir olamaz** → tek seferlik (non-consumable) uygulama
+     içi satın alma + "Satın alımı geri yükle" gerekir (yukarıdaki "teşekkür teması" için de geçerli).
+     Açık soru: 29/79/199 bağış seçenekleri kalsın mı, yerine tek 99,99 TL paket mi? Site ve gizlilik
+     metnindeki "tamamen ücretsiz" ifadesi "ücretsiz, isteğe bağlı destek" olarak güncellenir.
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
    kullanıcıya "doğru mu?" onayı; ekranda geçmeyen rakam uydurulmaz. Önce büyük bankalar (Akbank, Garanti,
