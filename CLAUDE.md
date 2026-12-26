@@ -357,7 +357,8 @@ Bunlar tercih değil, kısıt. Değiştirmeden önce sor.
      (yaklaşık 100 TL: hem destek hem kişiselleştirme). Temel görünüm ve tüm özellikler ücretsiz kalır.
      Apple notu: ödemeyle kalıcı açılan şey **tüketilebilir olamaz** → tek seferlik (non-consumable) uygulama
      içi satın alma + "Satın alımı geri yükle" gerekir (yukarıdaki "teşekkür teması" için de geçerli).
-     Açık soru: 29/79/199 bağış seçenekleri kalsın mı, yerine tek 99,99 TL paket mi? Site ve gizlilik
+     **Karar (26 Aralık 2026): tek paket, 99,99 TL** ("Destek ol, panelini kişiselleştir"); 29/79/199
+     seçenekleri ve tüketilebilir ürün planı bunun yerine kalktı. Site ve gizlilik
      metnindeki "tamamen ücretsiz" ifadesi "ücretsiz, isteğe bağlı destek" olarak güncellenir.
 5. **1.2 — Ekran görüntüsünden borç ekleme:** ekstre SS'i → cihaz içi metin tanıma (iOS Vision; fotoğraf
    cihazdan çıkmaz, kaydedilmez) → bankaya göre kural tabanlı ayrıştırma (bakiye, asgari, son ödeme, faiz) →
